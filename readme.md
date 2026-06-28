@@ -159,11 +159,11 @@ npm run dev
 
 ![Dahboard](assets/dashboard.png)
 
-![Home](assets/home.png)
+![Home](assets/home.jpg)
 
-![Friends](assets/friends.png)
+![Friends](assets/friends.jpg)
 
-![chat](assets/chat.png)
+![chat](assets/chat.jpg)
 
 ---
 
