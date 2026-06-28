@@ -155,22 +155,6 @@ npm run dev
 
 ## 📸 Screenshots
 
-Create a folder named **README Images**.
-
-```
-README Images/
-
-├── login.png
-├── onboarding.png
-├── home.png
-├── chat.png
-├── videocall.png
-├── themes.png
-```
-
-Example:
-
-```md
 ![Login](assets/login.png)
 
 ![Dahboard](assets/dashboard.png)
@@ -180,8 +164,6 @@ Example:
 ![Friends](assets/friends.png)
 
 ![chat](assets/chat.png)
-
-```
 
 ---
 
